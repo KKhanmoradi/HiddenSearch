@@ -1,0 +1,2 @@
+# HiddenSearch
+Expandable Search Widget
